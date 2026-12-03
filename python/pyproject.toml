@@ -8,7 +8,7 @@ version = "0.2.0"
 description = "Self-healing HTTP transport for OpenAI, Anthropic, and native Google Gemini requests. Fixes request-side failures at runtime and retries once."
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "Manifest" }]
 keywords = ["openai", "anthropic", "google", "gemini", "llm", "reliability", "self-healing", "httpx", "retry", "autofix"]
 dependencies = ["httpx>=0.24"]
@@ -28,7 +28,7 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 100
-target-version = "py39"
+target-version = "py310"
 src = ["src", "tests"]
 
 [tool.ruff.lint]
